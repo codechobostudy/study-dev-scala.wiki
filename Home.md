@@ -1,7 +1,8 @@
 # Member
- @loustler
- @audtjddld
- @m-s-k
+ @loustler<br>
+ @audtjddld<br>
+ @m-s-k<br>
+[Show](../../graphs/contributors)
 
 # Wiki
  공부한 것들을 정리할 Wiki
