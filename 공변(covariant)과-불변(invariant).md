@@ -19,5 +19,15 @@
 
  > 그러나 Scala의 covariant는 서브타입이 될 수 있다.
 
+* 자바에서 covariant가 될 경우 문제점
+```List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5);
+List<Object> objects = numbers;
+objects.add("aaa");```
+이 성립할 가능성이 있기 때문에 불가능
+
+> Scala의 List는 immutable이라 나중에 추가될 수가 없음
+
 수정할 부분이 있으면 수정해주세요 
 정확하지 않을 수 있습니다.
+
+이 contents는 케빈님의 도움을 받았습니다. 
