@@ -5,7 +5,7 @@
  - 자바의 `...`와 유사
  - ` 0 ~ n` 개의 인자라고 생각하면 될 듯 
  - 메서드 내부에서 가변인자가 Seq 로 바인딩 됨
- - def head(args: Int*): Int = args.head // 내부에서 Seq 로 바인딩 되어 Seq의 메서드인 head를 사용
+ - def head(args: Int*): Int = args.head // Seq의 메서드인 head를 사용
  - head(1,2,3) // => 1
 - `_*` 
  - Seq를 가변인자 메서드에 적용할 때 사용
