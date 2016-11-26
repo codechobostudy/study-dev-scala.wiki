@@ -12,4 +12,4 @@
  2. [동반 객체](동반-객체(Companion-Object)) by. loustler
  3. [스칼라 문법](Scala-Syntax) by. all member
  4. [함수형 프로그래밍이란?](함수형-프로그래밍이란-무엇인가%3F) by. audtjddld
- 5. [고차함수 일반화](3.4 foldRight 정리) by. m-s-k
+ 5. [고차함수 일반화](고차함수-일반화) by. m-s-k
