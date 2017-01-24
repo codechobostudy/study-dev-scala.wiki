@@ -1,7 +1,7 @@
 # Member
- @loustler<br>
- @audtjddld<br>
- @m-s-k<br>
+ [@loustler](https://github.com/loustler)<br>
+ [@audtjddld](https://github.com/audtjddld)<br>
+ [@m-s-k](https://github.com/m-s-k)<br>
 [Show](../graphs/contributors)
 
 # Wiki
